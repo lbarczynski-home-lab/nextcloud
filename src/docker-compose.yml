@@ -189,7 +189,7 @@ services:
     restart: unless-stopped
 
   redis:
-    image: redis:8.10.3
+    image: redis:8.12.2
     container_name: nextcloud_redis
     labels:
       - 'wud.watch=true'
