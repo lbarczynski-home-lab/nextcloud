@@ -214,7 +214,7 @@ services:
     restart: unless-stopped
 
   clamav:
-    image: clamav/clamav:1.5.4_base
+    image: clamav/clamav:1.5.5_base
     container_name: nextcloud_clamav
     labels:
       - 'wud.watch=true'
