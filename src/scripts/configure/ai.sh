@@ -48,7 +48,7 @@ configure_context_chat_stack() {
         fi
     fi
 
-    local backend_version="5.6.0"
+    local backend_version="${CONTEXT_CHAT_BACKEND_VERSION:?ERROR: CONTEXT_CHAT_BACKEND_VERSION is required}"
     local backend_info_xml="https://raw.githubusercontent.com/nextcloud/context_chat_backend/v${backend_version}/appinfo/info.xml"
     local backend_registered=0
     local exapp_list

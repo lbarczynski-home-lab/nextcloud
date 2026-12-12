@@ -1,4 +1,5 @@
-FROM nextcloud:35.0.4-apache
+ARG NEXTCLOUD_IMAGE_TAG
+FROM nextcloud:${NEXTCLOUD_IMAGE_TAG}
 
 # Install required system tools and libraries for multimedia processing and background workers:
 # - ffmpeg: Video preview generation and video transcoding (used by Memories app)
