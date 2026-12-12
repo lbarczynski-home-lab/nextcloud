@@ -334,7 +334,7 @@ services:
     restart: unless-stopped
 
   notify_push:
-    image: ghcr.io/nextcloud/notify_push:v1.4.2
+    image: ghcr.io/nextcloud/notify_push:v1.5.1
     container_name: nextcloud_notify_push
     labels:
       - 'wud.watch=true'
